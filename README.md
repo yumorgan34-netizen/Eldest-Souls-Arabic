@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.0**](https://github.com/yumorgan34-netizen/Eldest-Souls-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Eldest-Souls-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Eldest-Souls-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.0.1**](https://github.com/yumorgan34-netizen/Eldest-Souls-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Eldest-Souls-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Eldest-Souls-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -26,9 +26,9 @@ Eldest Souls لعبة أكشن RPG قاسية بأسلوب البكسل الفن
 | **المعرّف على Steam** | [1108590](https://store.steampowered.com/app/1108590) |
 | **المنصة** | Steam · Windows |
 | **المحرك** | Unity 2020.1.16f1 (Mono) · I2 Localization · TextMeshPro |
-| **الإصدار** | v1.0 — 2026-12-27 |
+| **الإصدار** | v1.0.1 — 2026-12-27 |
 | **ملفات التعريب** | 4 ملفات — 126,446,984 بايت (120.6 م.ب) |
-| **حجم حزمة ZIP** | 97.0 م.ب (101,661,314 بايت) — 1,046 ملفًا |
+| **حجم حزمة ZIP** | 96.5 م.ب (101,235,691 بايت) — 1,046 ملفًا |
 | **صيغة التوزيع** | حزمة ZIP — لانشر + ملفات ترجمة |
 
 ## ما الذي يشمله
@@ -37,17 +37,20 @@ Eldest Souls لعبة أكشن RPG قاسية بأسلوب البكسل الفن
 - الحوارات ونصوص السرد وأسماء الزعماء والأماكن والعناصر.
 - **اللغة العربية** في قائمة اللغات (13 لغة) — تُفعّل من إعدادات اللعبة: `Settings ← Language ← العربية`.
 - **خط عربي جديد (Vazirmatn)** داخل `TMP_RegularText_ar`: أشكال الحروف المتصلة كاملة (كان الخط السابق ينقصه 37 شكلًا فتُستبدل بحروف منفصلة خاطئة)، وحركات/تنوين بمواضع GPOS الصحيحة.
-- **لانشر:** تثبيت/إزالة/فحص مع نسخة احتياطية في `%LOCALAPPDATA%\UglaEldestSoulsArabic`، وواجهة عربية ومعاينة. بلا BepInEx وبلا إنترنت.
+- **لانشر:** تثبيت/إصلاح/إزالة/فحص مع نسخة احتياطية في `%LOCALAPPDATA%\UglaEldestSoulsArabic`، وواجهة عربية ومعاينة. يزيل تلقائيًا بقايا التعديلات القديمة (BepInEx) ويفتح اللعبة عبر Steam ويكتب سجلًّا تشخيصيًا في `launcher.log`. بلا BepInEx وبلا إنترنت.
 - لقطات من الإصدار:
 
 <table>
 <tr>
-<td align="center" width="50%"><a href="docs/screenshots/01-launcher.png"><img src="docs/screenshots/01-launcher.png" width="420"></a><br><sub>واجهة اللانشر — الإصدار 1.0</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/01-launcher.png"><img src="docs/screenshots/01-launcher.png" width="420"></a><br><sub>واجهة اللانشر — الإصدار 1.0.1</sub></td>
 <td align="center" width="50%"><a href="docs/screenshots/02-main-menu.png"><img src="docs/screenshots/02-main-menu.png" width="420"></a><br><sub>القائمة الرئيسية بالعربية</sub></td>
 </tr>
 <tr>
 <td align="center" width="50%"><a href="docs/screenshots/03-intro.png"><img src="docs/screenshots/03-intro.png" width="420"></a><br><sub>المشهد الافتتاحي بترجمة عربية سفلية</sub></td>
 <td align="center" width="50%"><a href="docs/screenshots/04-loading.png"><img src="docs/screenshots/04-loading.png" width="420"></a><br><sub>نص شاشة التحميل بالخط الجديد</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/05-gameplay.png"><img src="docs/screenshots/05-gameplay.png" width="420"></a><br><sub>الدخول إلى اللعب الفعلي — «مرسى الصليبيين»</sub></td>
 </tr>
 </table>
 
@@ -56,14 +59,20 @@ Eldest Souls لعبة أكشن RPG قاسية بأسلوب البكسل الفن
 - نسخة أصلية من **Eldest Souls** على Steam (رقم اللعبة 1108590) — Windows.
 - تشغيل Steam وتسجيل الدخول بحساب يملك اللعبة؛ اللعبة نفسها تتطلب ذلك.
 - إغلاق اللعبة تمامًا قبل التثبيت.
-- ملفات اللعبة الأصلية يجب أن تكون غير معدّلة. إن جرّبت تعريبًا سابقًا فأزله أولًا أو نفّذ «التحقق من سلامة ملفات اللعبة» في Steam.
+- ملفات اللعبة الأصلية يجب أن تكون غير معدّلة. إن جرّبت تعريبًا قديمًا يعتمد على BepInEx (مثل TMLArabic) فأزله أولًا، أو اترك الإصدار 1.0.1 يزيل بقاياه تلقائيًا عند الضغط على «ثبّت التعريب».
 
 ## التثبيت
 
-1. نزّل الحزمة `Eldest_Souls_Arabic_v1.0.zip` وفك ضغطها في مجلد فارغ.
+1. نزّل الحزمة `Eldest_Souls_Arabic_v1.0.1.zip` وفك ضغطها في مجلد فارغ.
 2. شغّل `EldestSoulsArabic.exe` — يمكنك تجربته بلا تثبيت عبر زر المعاينة، أو الضغط مباشرة على **«ثبّت التعريب»**.
 3. تأكّد من مجلد اللعبة (يُكتشف تلقائيًا من Steam عادةً)، وإن لم يظهر اضغط **«استعراض»**.
-4. بعد التثبيت، شغّل اللعبة من Steam ثم اختر: **الإعدادات ← اللغة ← «العربية»**.
+4. بعد التثبيت، شغّل اللعبة من Steam أو بزر **«تشغيل اللعبة»** ثم اختر: **الإعدادات ← اللغة ← «العربية»**.
+
+### إذا توقفت اللعبة عند شاشة سوداء أو شاشة التحميل
+
+1. أغلق اللعبة تمامًا من Steam (وتأكد من عدم وجودها في مدير المهام).
+2. شغّل `EldestSoulsArabic.exe` واضغط **«ثبّت التعريب»** مرة أخرى؛ يزيل أي بقايا BepInEx قديمة (تُحفظ في `%LOCALAPPDATA%\UglaEldestSoulsArabic\conflicts_*`) ثم يعيد نسخ الملفات ويتحقق من بصماتها.
+3. إن بقي التوقف: نفّذ «التحقق من سلامة ملفات اللعبة» في Steam ثم أعد الضغط على «ثبّت التعريب»، وأرسل آخر أسطر `%LOCALAPPDATA%\UglaEldestSoulsArabic\launcher.log` مع `Player.log` من مجلد اللعبة.
 
 بديل بسطر الأوامر من داخل مجلد الحزمة:
 
@@ -92,12 +101,12 @@ EldestSoulsArabic.exe --uninstall --dir "مسار مجلد اللعبة"
 ## التحقق من الحزمة
 
 ```bat
-certutil -hashfile Eldest_Souls_Arabic_v1.0.zip SHA256
+certutil -hashfile Eldest_Souls_Arabic_v1.0.1.zip SHA256
 ```
 
 البصمة الصحيحة في `SHA256SUMS.txt`:
 
-`b81c5f14c28d4dcb67616897b902c16ef4458a570a0d30c91c015cfdf2c0d9a1`
+`cacf85b2467f833ad24c67a1f56aba522d64e6235fa7e9be1b410e197687e57d`
 
 ## حدود التعريب
 
@@ -105,11 +114,19 @@ certutil -hashfile Eldest_Souls_Arabic_v1.0.zip SHA256
 - **الصوت والفيديو:** الحوارات الصوتية والأفلام تبقى بلغاتها الأصلية.
 - **الصور:** النصوص المطبوخة داخل الصور لا تتغير؛ التعريب يغطي النصوص داخل ملفات اللعبة.
 - **الخط:** خط Vazirmatn (رخصة SIL OFL 1.1) مبني داخل خط اللعبة، فلا حاجة لتثبيت خطوط على الجهاز.
-- **الفحص:** فحص ثابت للحزمة الأصلية وتغطية الخط لكل الحروف (بما فيها أشكال الحروف المتصلة والحركات)، واختبار آلي كامل للانشر (تثبيت/فحص/إزالة)، وفحص بصري داخل اللعبة (المشهد الافتتاحي، القائمة الرئيسية، شاشة التحميل) على نسخة Steam الحالية؛ لم تُجرَ جولة لعب كاملة لكل الشاشات.
+- **الفحص:** فحص ثابت لبصمات الحزمة وتغطية الخط لكل الحروف (بما فيها أشكال الحروف المتصلة والحركات)، واختبار آلي كامل للانشر (تثبيت/فحص/إصلاح/إزالة) على نسخة Steam الحالية؛ وفي 1.0.1 شمل التحقق الدخول إلى اللعب الفعلي بعد شاشة التحميل («متابعة» ← مشهد اللعب) والتحكم بحركة الشخصية، مع اختبار إزالة بقايا BepInEx القديمة. لم تُجرَ جولة لعب كاملة لكل الشاشات.
 - الترجمة غير رسمية، أُعدّت لهذه اللعبة وحدها؛ وأي تحديث من المطوّر قد يحتاج نسخة جديدة.
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.0.1 — 2026-12-27
+
+- **إصلاح التوقف عند شاشة التحميل/الشاشة السوداء:** إذا بقيت ملفات تعريب قديم يعتمد على BepInEx (مثل `BepInEx`، `winhttp.dll`، `doorstop_config.ini`، `.doorstop_version`) في مجلد اللعبة، كان اللانشر القديم يتركها مع ملفات التعريب الجديدة، فينهار إضافة `TMLArabic.dll` القديمة (MissingMethodException) وتتجمّد اللعبة. الإصدار 1.0.1 يكتشف هذه البقايا تلقائيًا ويزيلها عند الضغط على «ثبّت التعريب» (تُحفظ في `%LOCALAPPDATA%\UglaEldestSoulsArabic\conflicts_*`) ويعرض تنبيهًا واضحًا بحالة «يحتاج إصلاحًا».
+- **زر «تشغيل اللعبة»** يفتح اللعبة عبر Steam (`steam://rungameid/1108590`) بدل تشغيل الملف التنفيذي مباشرة، ويمنع التشغيل عند وجود بقايا قديمة أو تثبيت ناقص.
+- **سجل تشخيصي دائم:** `%LOCALAPPDATA%\UglaEldestSoulsArabic\launcher.log` يسجّل التثبيت والإصلاح والإزالة والتشغيل وأي خطأ.
+- **تحقق بعد النسخ** من بصمات الملفات الأربعة، وفحص وجود التعارضات في `--check`.
+- توثيق خطوات حلّ التوقف في `README_AR.txt`.
 
 ### v1.0 — 2026-12-27
 
@@ -138,4 +155,4 @@ certutil -hashfile Eldest_Souls_Arabic_v1.0.zip SHA256
 
 An Arabic localization for **Eldest Souls** (Steam AppID 1108590): menus, settings, skills, items, descriptions, NPC dialogues, boss/place names and achievements — 815 entries across 729 keys of I2 Localization. Arabic is added as a new language in the game's language list, with a new fully covering Arabic font (Vazirmatn) rebuilt inside `TMP_RegularText_ar` with correct contextual forms and mark positioning.
 
-Install: close the game, unzip `Eldest_Souls_Arabic_v1.0.zip`, run `EldestSoulsArabic.exe`, confirm the game folder and press **ثبّت التعريب** (install), then launch the game from Steam and select **العربية** in Settings → Language. Uninstall from the same tool (restores the four original files) or verify game files in Steam. Voice-over and videos stay in their original languages. No game assets are included; Vazirmatn is licensed under SIL OFL 1.1. The game and its assets belong to their owners.
+Install: close the game, unzip `Eldest_Souls_Arabic_v1.0.1.zip`, run `EldestSoulsArabic.exe`, confirm the game folder and press **ثبّت التعريب** (install), then launch the game from Steam or the **تشغيل اللعبة** button and select **العربية** in Settings → Language. If the game hangs on a black loading screen after an older BepInEx-based patch (e.g. `BepInEx`, `winhttp.dll`, `doorstop_config.ini` left in the game folder), just press **ثبّت التعريب** again: v1.0.1 moves those leftovers to `%LOCALAPPDATA%\UglaEldestSoulsArabic\conflicts_*` and repairs the install. A diagnostic log is written to `%LOCALAPPDATA%\UglaEldestSoulsArabic\launcher.log`. Uninstall from the same tool (restores the four original files) or verify game files in Steam. Voice-over and videos stay in their original languages. No game assets are included; Vazirmatn is licensed under SIL OFL 1.1. The game and its assets belong to their owners.

@@ -1,0 +1,141 @@
+<div dir="rtl" align="center">
+
+# تعريب Eldest Souls — إلدست سولز
+
+تعريب عربي كامل لِـ Eldest Souls (Steam AppID 1108590): القوائم والإعدادات والمهارات والأدوات والأوصاف وحوارات الشخصيات والنصوص التعريفية، مع خط عربي جديد كامل التغطية يُستبدل به خط اللعبة.
+
+![الإصدار](https://img.shields.io/github/v/release/yumorgan34-netizen/Eldest-Souls-Arabic?style=flat-square&label=version&color=2ea44f)
+![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
+![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
+
+[**⬇️ تحميل التعريب v1.0**](https://github.com/yumorgan34-netizen/Eldest-Souls-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Eldest-Souls-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Eldest-Souls-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+
+</div>
+
+<div dir="rtl">
+
+## عن التعريب
+
+Eldest Souls لعبة أكشن RPG قاسية بأسلوب البكسل الفني؛ تدور أحداثها في عالم منهار بعد سقوط البشرية، حيث تقاتل زعماء عظامًا في معابد وقد دمرها الخراب.
+
+**التعريب** يغطي **815 مدخلًا نصيًا في 729 مفتاحًا** من نظام I2 Localization (القوائم، الإعدادات، المهارات، شجرة المواهب، الأدوات، الأوصاف، حوارات الشخصيات، أسماء الزعماء والأماكن، الإنجازات، التلميحات، النصوص التمهيدية). أُضيفت **اللغة العربية كلغة جديدة** إلى قائمة لغات اللعبة، مع **خط عربي جديد (Vazirmatn)** أعيد بناؤه داخل خط اللعبة الديناميكي/الثابت `TMP_RegularText_ar` بأشكال حروف متصلة صحيحة وحركات وتنوين في مواضعها الصحيحة.
+
+| | |
+|---|---|
+| **اللعبة** | Eldest Souls |
+| **المعرّف على Steam** | [1108590](https://store.steampowered.com/app/1108590) |
+| **المنصة** | Steam · Windows |
+| **المحرك** | Unity 2020.1.16f1 (Mono) · I2 Localization · TextMeshPro |
+| **الإصدار** | v1.0 — 2026-12-27 |
+| **ملفات التعريب** | 4 ملفات — 126,446,984 بايت (120.6 م.ب) |
+| **حجم حزمة ZIP** | 97.0 م.ب (101,661,314 بايت) — 1,046 ملفًا |
+| **صيغة التوزيع** | حزمة ZIP — لانشر + ملفات ترجمة |
+
+## ما الذي يشمله
+
+- القوائم الرئيسية والإعدادات ورسائل اللعب والمهارات والأدوات والأوصاف والإنجازات.
+- الحوارات ونصوص السرد وأسماء الزعماء والأماكن والعناصر.
+- **اللغة العربية** في قائمة اللغات (13 لغة) — تُفعّل من إعدادات اللعبة: `Settings ← Language ← العربية`.
+- **خط عربي جديد (Vazirmatn)** داخل `TMP_RegularText_ar`: أشكال الحروف المتصلة كاملة (كان الخط السابق ينقصه 37 شكلًا فتُستبدل بحروف منفصلة خاطئة)، وحركات/تنوين بمواضع GPOS الصحيحة.
+- **لانشر:** تثبيت/إزالة/فحص مع نسخة احتياطية في `%LOCALAPPDATA%\UglaEldestSoulsArabic`، وواجهة عربية ومعاينة. بلا BepInEx وبلا إنترنت.
+- لقطات من الإصدار:
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-launcher.png"><img src="docs/screenshots/01-launcher.png" width="420"></a><br><sub>واجهة اللانشر — الإصدار 1.0</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/02-main-menu.png"><img src="docs/screenshots/02-main-menu.png" width="420"></a><br><sub>القائمة الرئيسية بالعربية</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/03-intro.png"><img src="docs/screenshots/03-intro.png" width="420"></a><br><sub>المشهد الافتتاحي بترجمة عربية سفلية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/04-loading.png"><img src="docs/screenshots/04-loading.png" width="420"></a><br><sub>نص شاشة التحميل بالخط الجديد</sub></td>
+</tr>
+</table>
+
+## قبل التثبيت
+
+- نسخة أصلية من **Eldest Souls** على Steam (رقم اللعبة 1108590) — Windows.
+- تشغيل Steam وتسجيل الدخول بحساب يملك اللعبة؛ اللعبة نفسها تتطلب ذلك.
+- إغلاق اللعبة تمامًا قبل التثبيت.
+- ملفات اللعبة الأصلية يجب أن تكون غير معدّلة. إن جرّبت تعريبًا سابقًا فأزله أولًا أو نفّذ «التحقق من سلامة ملفات اللعبة» في Steam.
+
+## التثبيت
+
+1. نزّل الحزمة `Eldest_Souls_Arabic_v1.0.zip` وفك ضغطها في مجلد فارغ.
+2. شغّل `EldestSoulsArabic.exe` — يمكنك تجربته بلا تثبيت عبر زر المعاينة، أو الضغط مباشرة على **«ثبّت التعريب»**.
+3. تأكّد من مجلد اللعبة (يُكتشف تلقائيًا من Steam عادةً)، وإن لم يظهر اضغط **«استعراض»**.
+4. بعد التثبيت، شغّل اللعبة من Steam ثم اختر: **الإعدادات ← اللغة ← «العربية»**.
+
+بديل بسطر الأوامر من داخل مجلد الحزمة:
+
+```bat
+EldestSoulsArabic.exe --install --dir "مسار مجلد اللعبة"
+EldestSoulsArabic.exe --check   --dir "مسار مجلد اللعبة"
+EldestSoulsArabic.exe --uninstall --dir "مسار مجلد اللعبة"
+```
+
+البرنامج لا يحتاج Python ولا اتصالًا بالإنترنت. يتحقق من ملفات اللعبة، ويحفظ نسخة أصلية من كل ملف يستبدله، ثم يثبّت التعريب. ملفات الحفظ وتقدم اللاعب لا تُلمس.
+
+## الإزالة والاستعادة
+
+1. أغلق اللعبة.
+2. شغّل `EldestSoulsArabic.exe` واضغط **«أزل التعريب»**، أو نفّذ:
+
+```bat
+EldestSoulsArabic.exe --uninstall --dir "مسار مجلد اللعبة"
+```
+
+3. تعيد الإزالة الملفات الأصلية الأربعة من النسخة الاحتياطية وتترك ملفات الحفظ كما هي.
+4. بديل دائم: Steam ← خصائص اللعبة ← الملفات المثبّتة ← **التحقق من سلامة ملفات اللعبة**.
+
+> النسخة الاحتياطية تُحفظ في `%LOCALAPPDATA%\UglaEldestSoulsArabic`، وتُستعاد تلقائيًا عند الإزالة.
+
+## التحقق من الحزمة
+
+```bat
+certutil -hashfile Eldest_Souls_Arabic_v1.0.zip SHA256
+```
+
+البصمة الصحيحة في `SHA256SUMS.txt`:
+
+`b81c5f14c28d4dcb67616897b902c16ef4458a570a0d30c91c015cfdf2c0d9a1`
+
+## حدود التعريب
+
+- **اللغة:** أُضيفت العربية كلغة جديدة في اللعبة (بدل استبدال لغة قائمة)، وتُختار من إعدادات اللعبة: `Settings ← Language ← العربية`.
+- **الصوت والفيديو:** الحوارات الصوتية والأفلام تبقى بلغاتها الأصلية.
+- **الصور:** النصوص المطبوخة داخل الصور لا تتغير؛ التعريب يغطي النصوص داخل ملفات اللعبة.
+- **الخط:** خط Vazirmatn (رخصة SIL OFL 1.1) مبني داخل خط اللعبة، فلا حاجة لتثبيت خطوط على الجهاز.
+- **الفحص:** فحص ثابت للحزمة الأصلية وتغطية الخط لكل الحروف (بما فيها أشكال الحروف المتصلة والحركات)، واختبار آلي كامل للانشر (تثبيت/فحص/إزالة)، وفحص بصري داخل اللعبة (المشهد الافتتاحي، القائمة الرئيسية، شاشة التحميل) على نسخة Steam الحالية؛ لم تُجرَ جولة لعب كاملة لكل الشاشات.
+- الترجمة غير رسمية، أُعدّت لهذه اللعبة وحدها؛ وأي تحديث من المطوّر قد يحتاج نسخة جديدة.
+- صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
+
+## سجل التغييرات
+
+### v1.0 — 2026-12-27
+
+- الإصدار الأول: تعريب 815 مدخلًا (729 مفتاحًا) من I2 Localization + إضافة اللغة العربية إلى قائمة اللغات.
+- خط عربي جديد كامل التغطية (Vazirmatn) داخل `TMP_RegularText_ar` بأشكال متصلة صحيحة وحركات في مواضعها.
+- استبدال 4 ملفات فقط (`resources.assets`، `level1`، `Assembly-CSharp.dll`، `Unity.TextMeshPro.dll`) دون BepInEx.
+- لانشر مستقل: تثبيت/إزالة/فحص مع نسخة احتياطية واستعادة، ومعاينة للواجهة.
+
+## الاعتمادات والحقوق
+
+- **اللعبة:** Eldest Souls — تطوير Fallen Flag Studio ونشر United Label.
+- **الخط:** Vazirmatn — رخصة SIL Open Font License 1.1 (مدمج داخل خط اللعبة).
+- **القناة:** The Missing Level — ألعبني بالعربي · [يوتيوب](https://www.youtube.com/@TheMissingLevel)
+- **التوزيع:** مجاني، ويُمنع بيعه أو الانتفاع منه ماديًا.
+- **البلاغات:** Issues في المستودع
+
+> [!NOTE]
+> أسماء اللعبة وشعارها وأصولها ملك لأصحابها وناشريها. هذا المستودع يوزّع ملفات ترجمة من إنتاجنا فقط،
+> ولا يحتوي أي أصل من أصول اللعبة. التفاصيل في [NOTICE.md](NOTICE.md).
+
+</div>
+
+---
+
+## English
+
+An Arabic localization for **Eldest Souls** (Steam AppID 1108590): menus, settings, skills, items, descriptions, NPC dialogues, boss/place names and achievements — 815 entries across 729 keys of I2 Localization. Arabic is added as a new language in the game's language list, with a new fully covering Arabic font (Vazirmatn) rebuilt inside `TMP_RegularText_ar` with correct contextual forms and mark positioning.
+
+Install: close the game, unzip `Eldest_Souls_Arabic_v1.0.zip`, run `EldestSoulsArabic.exe`, confirm the game folder and press **ثبّت التعريب** (install), then launch the game from Steam and select **العربية** in Settings → Language. Uninstall from the same tool (restores the four original files) or verify game files in Steam. Voice-over and videos stay in their original languages. No game assets are included; Vazirmatn is licensed under SIL OFL 1.1. The game and its assets belong to their owners.
